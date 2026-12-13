@@ -4,12 +4,12 @@
 
 🎓 Electronic and Electrical Engineering Student
 
-🔧 Embedded Systems • Simulations • Hardware Learning Journey
+🔧 Embedded Systems  • Hardware Learning Journey
 
 🧠 About Me
 
 I’m an engineering student passionate about understanding how real world electronic systems work from simple circuits to embedded systems and microcontrollers.
-I learn best by building, testing, breaking, and improving systems through hands on projects and simulations.
+I learn best by building, testing, breaking, and improving systems through hands on projects.
 Right now, I’m focused on growing in:
 Embedded systems development
 Microcontroller programming
