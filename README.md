@@ -13,41 +13,31 @@ I learn best by building, testing, breaking, and improving systems through hands
 Right now, I’m focused on growing in:
 Embedded systems development
 Microcontroller programming
-Electronics lab experimentation
-Simulation based learning
+
 
 ⚙️ What I’m Working With
 
-Languages: C, C++, MicroPython
+Languages: C++, MicroPython
 
 Microcontroller: Raspberry Pi Pico 2W
 
-Simulation Tools: Tinkercad, Proteus
-
-Engineering Tools: MATLAB (coming soon), Electronic and Electrical lab instrument 
-Concepts.
 
 🛠️ What I’m Building
-📌 Simulation based projects (Tinkercad Arduino experiments)
 📌 Raspberry Pi Pico 2W embedded projects
-📌 Electronics lab reports and practicals
 📌 MATLAB based modeling and signal processing (coming soon)
 
 Each project is documented as part of my learning process.
 
 📁 Featured Areas
-🖥️ Simulations → Virtual circuit experiments 
 🍓 Pico 2W Projects → MicroPython / C embedded builds
-🧪 Electronics Lab Work → School practical experiments
 📊 MATLAB Work → Signal processing & system modeling (coming soon)
-📚 Resources → Notes, references, and learning materials
+📚 Resources → Notes, Youtube videos, references, and learning materials
 
 📈 Current Focus
 
 Understanding embedded system fundamentals
 Improving circuit analysis skills
 Building consistency in project documentation
-Moving from simulation → real hardware systems
 
 ⚠️ Note
 
